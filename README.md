@@ -52,6 +52,8 @@ A Chrome extension (Manifest V3) for family physicians working in MedAccess. It 
 
 It runs in the browser on the MedAccess page that is open. It does not create a Go-Around account, and it does not send patient names or letter text to Go-Around.
 
+**Install.** [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/physician-assistant-medac/odhjmilhcgdmckmhanmgndljplegegff) by direct link. The item is unlisted, so it does not appear in store search.
+
 This extension is not listed as a public product on go-around.ca. A demo can be arranged on request.
 
 ## Source code
